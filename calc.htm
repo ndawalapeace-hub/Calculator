@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+    
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="Calc" disabled>
+        <div class="buttons">
+        
+        <button onclick="live('(')">(</button>
+        <button onclick="live(')')">)</button>
+        <button onclick="live('√')">√</button>
+        <button onclick="clearDisplay()">C</button><br>
+        <button onclick="live('7')">7</button>
+        <button onclick="live('8')">8</button>
+        <button onclick="live('9')">9</button>
+        <button onclick="live('*')">×</button><br>
+        <button onclick="live('4')">4</button>
+        <button onclick="live('5')">5</button>
+        <button onclick="live('6')">6</button>
+        <button onclick="live('-')">-</button><br>
+        <button onclick="live('1')">1</button>
+        <button onclick="live('2')">2</button>
+        <button onclick="live('3')">3</button>
+        <button onclick="live('+')">+</button><br>
+        <button onclick="live('**')">^</button>
+        <button onclick="live('0')">0</button>
+        <button onclick="live('.')">.</button>
+        <button onclick="live('/')">÷</button><br>
+        <button id="equals" onclick = "calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="calcu.js"></script>
+    </body>
+</html>

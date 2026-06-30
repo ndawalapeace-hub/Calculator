@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+    background-color: #00000097;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    border-color: #09988c;
+    padding: 30px;
+
+    
+}
+
+body{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    background-image: url('image.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+button{
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+    background-color: #d9d9d9;
+    border-radius: 10px;
+}
+
+#Calc{
+    width: 250px;
+    height: 50px;
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+
+input:disabled{
+    background-color: #f2f2f2;
+    color: #000;
+    font-size: 20px;
+    text-align: right;
+    padding:2pp;
+}
+
+#equals{
+    background-color: goldenrod;
+    font-weight: bold;
+    width: 113px;
+    font-size: 30px;
+
+}
+
